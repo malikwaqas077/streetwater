@@ -1,0 +1,49 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: backend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv python install 3.12 && uv sync --group dev --group research
+      - run: uv run ruff check ..
+      - run: uv run pytest --cov=streetwater --cov-report=term-missing
+      - name: The flood solver keeps its water and agrees with cases that can be worked out by hand
+        run: uv run pytest -q ../research/test_solver.py
+      - name: Sentences written to mislead
+        run: for i in 1 2 3; do uv run python ../evaluation/blind.py ../evaluation/blind$i.json; done
+  frontend:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: frontend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: frontend/package-lock.json }
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+  e2e:
+    needs: [backend, frontend]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: frontend/package-lock.json }
+      - run: cd backend && uv python install 3.12 && uv sync
+      - run: cd frontend && npm ci && npm run build && npx playwright install --with-deps chromium
+      - run: cd backend && (STREETWATER_BASE_PATH=/streetwater uv run uvicorn streetwater.api:app --port 8522 &) && sleep 12
+      - run: cd frontend && npx playwright test --trace off
+  docker:
+    needs: [backend, frontend]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t streetwater .
+      - run: docker run -d --name app -p 8522:8522 streetwater && sleep 10
+      - name: It answers inside the image, without a key
+        run: |
+          curl -sf localhost:8522/streetwater/api/ask -H 'Content-Type: application/json' -d '{"question":"Will Newgate Street flood?"}' | tee out.json | head -c 400 || { docker logs app; exit 1; }
+          python3 -c "import json; a=json.load(open('out.json')); assert a['engine']=='rules' and 'Newgate Street' in a['sentences'][0]['text'] and a['advice'][0]['id']=='G-water'"

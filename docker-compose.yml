@@ -1,0 +1,8 @@
+services:
+  streetwater:
+    build: .
+    ports: ["8522:8522"]
+    environment: ["ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}"]
+    volumes: ["log:/app/backend/var"]
+    restart: unless-stopped
+volumes: { log: {} }

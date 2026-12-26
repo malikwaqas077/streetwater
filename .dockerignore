@@ -1,0 +1,11 @@
+**/node_modules
+**/.venv
+**/build
+**/var
+**/*.env
+frontend/dist
+data
+research
+evaluation
+docs
+.git

@@ -1,0 +1,14 @@
+/data/
+/research/build/
+__pycache__/
+.venv/
+node_modules/
+dist/
+*.so
+*.tsbuildinfo
+.env
+*.env
+.coverage
+test-results/
+playwright-report/
+var/

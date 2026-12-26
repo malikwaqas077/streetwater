@@ -1,0 +1,37 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/bricolage-grotesque';
+
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Inter Variable', ui-sans-serif, sans-serif;
+  --color-night: #101c33;
+  --color-floor: #f4f5f2;
+  --color-panel: #e7eaec;
+  --color-line: #cfd5da;
+  --color-ink: #14203a;
+  --color-ink-soft: #4b5870;
+  --color-brand: #1f5ea8;
+  --color-brand-soft: #e2edf9;
+  --color-sign: #ffd21f;
+  --color-warn: #7a4a00;
+  --color-warn-soft: #fff1d6;
+  --color-danger: #b3261e;
+  --color-danger-soft: #fde9e7;
+  --color-good: #146c43;
+  --color-good-soft: #e2f3ea;
+}
+
+html, body, #root { height: 100%; }
+body { @apply bg-floor text-ink antialiased; font-feature-settings: 'tnum' 1, 'cv11' 1; }
+h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.01em; }
+@utility card { @apply min-w-0 bg-white rounded-xl border border-line; }
+@utility focus-ring { @apply focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand; }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed focus-ring; }
+@utility btn-primary { @apply btn bg-night text-white hover:bg-brand; }
+@utility btn-ghost { @apply btn bg-white border border-line text-ink hover:bg-panel; }
+@utility chip { @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-medium whitespace-nowrap; }
+@utility input { @apply w-full rounded-lg border border-line bg-white px-3 py-2 text-sm focus-ring; }
+@utility th { @apply text-left text-xs font-medium text-ink-soft px-3 py-2; }
+@utility td { @apply px-3 py-2 align-top text-sm; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

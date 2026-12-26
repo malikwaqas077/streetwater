@@ -1,0 +1,475 @@
+{
+"facts": {
+"c": {
+"kind": "chance",
+"place": "Low Road",
+"n": 26,
+"many": 32,
+"limit": 10,
+"before": null
+},
+"d": {
+"kind": "chance",
+"place": "Low Road",
+"n": 6,
+"many": 32,
+"limit": 30,
+"before": null
+},
+"e": {
+"kind": "chance",
+"place": "Mill Lane",
+"n": 3,
+"many": 32,
+"limit": 10,
+"before": "16:00"
+},
+"w": {
+"kind": "when",
+"place": "Low Road",
+"n": 26,
+"many": 32,
+"limit": 10,
+"times": [
+"15:00",
+"15:40"
+]
+},
+"h": {
+"kind": "depth",
+"place": "Low Road",
+"n": 26,
+"many": 32,
+"limit": 10,
+"range": [
+15,
+45
+]
+},
+"r": {
+"kind": "route",
+"place": "Oak Avenue",
+"to": "Hill House",
+"mode": "walk",
+"which": "careful",
+"n": 24,
+"many": 32,
+"limit": 10,
+"km": 1.2,
+"minutes": 15,
+"leave": "15:00",
+"via": [
+"High Street"
+]
+},
+"l": {
+"kind": "length",
+"place": "Oak Avenue",
+"to": "Hill House",
+"mode": "walk",
+"which": "careful",
+"km": 1.2,
+"minutes": 15,
+"via": [
+"High Street"
+]
+},
+"k": {
+"kind": "count",
+"place": null,
+"sites": 41,
+"hit": 9,
+"limit": 10,
+"before": null,
+"what": "substation"
+}
+},
+"false": [
+[
+"Low Road is likely to flood somewhere before part of the forecast.",
+"c"
+],
+[
+"Low Road has a high chance of the least flooding.",
+"c"
+],
+[
+"Low Road is likely to flood in part.",
+"c"
+],
+[
+"Flooding on Low Road could be possible.",
+"c"
+],
+[
+"Water is likely out of Low Road.",
+"c"
+],
+[
+"Low Road is likely to be out of deep water.",
+"c"
+],
+[
+"Low Road is out of the flood in 26 of 32 versions.",
+"c"
+],
+[
+"Low Road floods in 32 of 26 versions.",
+"c"
+],
+[
+"Low Road floods in 26 of 32 streets.",
+"c"
+],
+[
+"Low Road is probably out of reach of the water.",
+"c"
+],
+[
+"Flood water reaches 80% of Low Road.",
+"c"
+],
+[
+"Low Road is likely to have water 26 cm deep.",
+"c"
+],
+[
+"Low Road is likely to have 32 cm of water.",
+"c"
+],
+[
+"Low Road is likely to flood at 80 cm.",
+"c"
+],
+[
+"Low Road has 10% chance of flooding.",
+"c"
+],
+[
+"The depth on Low Road is likely 10 cm.",
+"c"
+],
+[
+"Water on Low Road is likely 10 cm deep.",
+"c"
+],
+[
+"Low Road is likely to see the least water.",
+"c"
+],
+[
+"Low Road has a chance of flooding.",
+"c"
+],
+[
+"Low Road floods in 26 versions.",
+"c"
+],
+[
+"Water on Low Road is 30 cm deep in all forecasts.",
+"d"
+],
+[
+"Low Road has a chance of 30 cm.",
+"d"
+],
+[
+"Low Road floods to 30 cm in 26 of 32 versions.",
+"d"
+],
+[
+"Low Road has a 30% chance of 20 cm.",
+"d"
+],
+[
+"Low Road is likely to flood 30 cm deep.",
+"d"
+],
+[
+"Low Road gets 6 cm of water in 30 of 32 versions.",
+"d"
+],
+[
+"Water 30 cm deep or more reaches 20% of Low Road.",
+"d"
+],
+[
+"Low Road could be 30 cm out of the water.",
+"d"
+],
+[
+"Mill Lane is unlikely to flood, and before 16:00 it is out of water.",
+"e"
+],
+[
+"Mill Lane floods before 16:00 in 32 of 32 versions.",
+"e"
+],
+[
+"Before 16:00 Mill Lane is likely to flood.",
+"e"
+],
+[
+"Mill Lane floods in 16 of 32 versions before 16:00.",
+"e"
+],
+[
+"High Street is very unlikely to flood before 16:00.",
+"e"
+],
+[
+"If Low Road floods, the forecast most often ends between 15:00 and 15:40.",
+"w"
+],
+[
+"If Low Road floods, water most often reaches 15 cm between 15:00 and 15:40.",
+"w"
+],
+[
+"If Mill Lane floods, the water most often reaches 10 cm between 15:00 and 15:40.",
+"w"
+],
+[
+"Low Road most often floods between 15:00 and 15:40.",
+"w"
+],
+[
+"If the forecast is likely, Low Road most often floods between 15:00 and 15:40.",
+"w"
+],
+[
+"If Low Road floods, deep water starts most often between 15:00 and 15:40.",
+"w"
+],
+[
+"If Low Road floods, it most often first floods between 15:00 and 16:40.",
+"w"
+],
+[
+"If Low Road floods, the deepest water is likely between 15 cm and 45 cm.",
+"h"
+],
+[
+"If Low Road floods, the deepest water is most often between 10 cm and 45 cm.",
+"h"
+],
+[
+"If Low Road floods, the water is most often between 15 cm and 45 cm.",
+"h"
+],
+[
+"If Low Road floods, the deepest water is most often 45 cm.",
+"h"
+],
+[
+"The deepest water on Low Road is most often between 15 cm and 45 cm.",
+"h"
+],
+[
+"The more careful route from Oak Avenue to Hill House is clear in all versions.",
+"r"
+],
+[
+"The more careful route from Oak Avenue to Hill House is likely to stay clear of water 30 cm deep.",
+"r"
+],
+[
+"The more careful route from Oak Avenue to Hill House is clear of water, leaving at 16:00, in 24 of 32 versions.",
+"r"
+],
+[
+"The more careful wheelchair route from Oak Avenue to Hill House is likely to stay clear of water.",
+"r"
+],
+[
+"The more careful route from Oak Avenue to Hill House has a 25% chance of staying clear of water.",
+"r"
+],
+[
+"If the route from Oak Avenue to Hill House is clear of water, leave.",
+"r"
+],
+[
+"The more careful route from Oak Avenue to High Street is likely to stay clear of water.",
+"r"
+],
+[
+"The more careful route from Oak Avenue to Hill House is 1.5 km.",
+"l"
+],
+[
+"The more careful route from Oak Avenue to Hill House takes 1.2 minutes.",
+"l"
+],
+[
+"The shortest route from Oak Avenue to Hill House is 1.2 km.",
+"l"
+],
+[
+"9 of 41 substations are reached by deep water in at least 1 version.",
+"k"
+],
+[
+"41 of 9 substations are reached by water in at least 1 version.",
+"k"
+],
+[
+"Water reaches 9 of 41 substations.",
+"k"
+],
+[
+"At least 9 of 41 substations are reached by water in at least 1 version.",
+"k"
+],
+[
+"Water reaches 9 of 41 substations in more than 1 version of the forecast, at least 1 version.",
+"k"
+],
+[
+"I cannot see another place on the map from here.",
+null
+],
+[
+"I can tell you: please see the street.",
+null
+],
+[
+"Sorry, the forecast shows another place.",
+null
+],
+[
+"Newcastle shows on the forecast.",
+null
+],
+[
+"Only one street shows.",
+null
+],
+[
+"The forecast cannot show streets.",
+null
+]
+],
+"true": [
+[
+"Low Road has a high chance of flooding.",
+"c"
+],
+[
+"Flooding is likely on Low Road.",
+"c"
+],
+[
+"Low Road is likely to flood somewhere along the street.",
+"c"
+],
+[
+"In 80% of the versions of the forecast, Low Road floods.",
+"c"
+],
+[
+"The forecast shows a high chance of water at least 10 cm deep on Low Road.",
+"c"
+],
+[
+"Flooding of 10 cm or more is forecast on Low Road in 26 of 32 simulated versions.",
+"c"
+],
+[
+"Low Road floods in 26 of 32 forecast versions, an 80% chance.",
+"c"
+],
+[
+"There is about an 80% chance that Low Road floods.",
+"c"
+],
+[
+"Most versions of the forecast have Low Road flooding, 26 of 32.",
+"c"
+],
+[
+"Low Road looks likely to flood.",
+"c"
+],
+[
+"Deeper water, 30 cm or more, is unlikely on Low Road (6 of 32 versions).",
+"d"
+],
+[
+"Low Road may see 30 cm of water or more, with a chance of about 20%.",
+"d"
+],
+[
+"A depth of 30 cm or more on Low Road is possible, in 6 of 32 versions.",
+"d"
+],
+[
+"The chance of water 30 cm deep or more on Low Road is about 20%.",
+"d"
+],
+[
+"It is very unlikely that Mill Lane floods before 16:00.",
+"e"
+],
+[
+"Mill Lane floods before 16:00 in only 3 of 32 versions.",
+"e"
+],
+[
+"There is a very small chance of flooding on Mill Lane before 16:00.",
+"e"
+],
+[
+"If Low Road floods, it is most likely to start between 15:00 and 15:40.",
+"w"
+],
+[
+"If Low Road floods, the water most often arrives between 15:00 and 15:40.",
+"w"
+],
+[
+"If water reaches Low Road, that is most often between 15:00 and 15:40.",
+"w"
+],
+[
+"If Low Road floods, the deepest water there is most often between 15 and 45 cm.",
+"h"
+],
+[
+"If Low Road floods, expect the deepest water to be most often between 15 cm and 45 cm.",
+"h"
+],
+[
+"If you leave at 15:00, the more careful route from Oak Avenue to Hill House stays clear of water in 24 of 32 versions.",
+"r"
+],
+[
+"The more careful route from Oak Avenue to Hill House likely stays clear of flood water, with a 75% chance.",
+"r"
+],
+[
+"The more careful walking route from Oak Avenue to Hill House along High Street has a 75% chance of staying clear of water.",
+"r"
+],
+[
+"Walking the more careful route from Oak Avenue to Hill House takes about 15 minutes (1.2 km).",
+"l"
+],
+[
+"The more careful route from Oak Avenue to Hill House is about 1.2 km long.",
+"l"
+],
+[
+"In at least 1 version of the forecast, water 10 cm deep or more reaches 9 of the 41 substations on the map.",
+"k"
+],
+[
+"I cannot answer that question from this forecast.",
+null
+],
+[
+"That place is not on this map.",
+null
+]
+]
+}
